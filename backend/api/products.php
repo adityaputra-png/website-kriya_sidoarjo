@@ -11,7 +11,8 @@ $categoryFallbacks = [
     'Tas Kulit Lokal' => 'Kulit',
     'Anyaman' => 'Anyaman',
     'Kayu' => 'Kayu',
-    'Keramik' => 'Keramik',
+    'Keramik' => 'Tanah Liat',
+    'Tanah Liat' => 'Tanah Liat',
     'Tenun' => 'Tenun',
 ];
 
