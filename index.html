@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f5ee">
+  <meta name="description" content="Temukan kerajinan autentik dari pengrajin lokal Sidoarjo.">
+  <title>Kriya Sidoarjo — Karya Lokal, Cerita yang Bernilai</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/responsive.css">
+  <script src="./js/app.js" defer></script>
+</head>
+<body>
+  <div class="page-loader" id="page-loader" role="status" aria-live="polite">
+    <div class="page-loader-card">
+      <span class="loader-mark" aria-hidden="true">✳</span>
+      <strong>Menyiapkan ruang berkarya</strong>
+      <div class="loading-track" role="progressbar" aria-label="Memuat halaman" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <span></span>
+      </div>
+      <small>Kriya Sidoarjo</small>
+    </div>
+  </div>
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+  <!-- Announcement bar -->
+  <div class="announcement">Dibuat dengan tangan, tumbuh dari Sidoarjo <span>✳</span> Dukung kriya lokal hari ini</div>
+  <!-- Site navigation -->
+  <header class="site-header">
+    <a class="brand" href="./index.html#home" aria-label="Kriya Sidoarjo, beranda">
+      <span class="brand-jawa" lang="jv">ꦏꦿꦶꦪ ꦱꦶꦢꦺꦴꦲꦂꦗꦺꦴ</span>
+      <span class="brand-name">kriya<span>sidoarjo</span></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Buka navigasi">☰</button>
+    <nav class="main-nav" aria-label="Navigasi utama">
+      <a href="./index.html#karya">Jelajahi karya</a>
+      <a href="./index.html#pengrajin">Pengrajin</a>
+      <a href="./index.html#tentang">Tentang kami</a>
+      <a href="./dashboard.html" data-action="dashboard">Dashboard</a>
+    </nav>
+    <div class="header-actions">
+      <label class="header-search">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg>
+        <input id="header-search" type="search" placeholder="Cari karya atau pengrajin" aria-label="Cari karya atau pengrajin">
+      </label>
+      <button class="cart-button" type="button" data-action="cart" aria-label="Keranjang belanja">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.2a2 2 0 0 0 1.9-1.4L21 8H6"></path><circle cx="9.5" cy="20" r="1"></circle><circle cx="18" cy="20" r="1"></circle></svg>
+        <span class="cart-count" id="cart-count" hidden>0</span>
+      </button>
+      <button class="button button-dark button-small" type="button" data-action="login" id="account-button">Masuk</button>
+    </div>
+  </header>
+
+  <!-- Homepage sections -->
+  <main id="main">
+    <!-- Hero section -->
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <h1>Karya lokal,<br><em>cerita yang bernilai.</em></h1>
+        <p class="hero-description">Bukan sekadar barang. Setiap karya menyimpan ketekunan tangan, cerita keluarga, dan kebanggaan dari tanah Sidoarjo.</p>
+        <div class="hero-actions">
+          <a class="button button-rust" href="#karya">Temukan karya <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#pengrajin">Kenali para pengrajin <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=1200&q=85" alt="Suasana meja kerja dan alat-alat pembuat kerajinan tangan">
+        <div class="image-caption"></div>
+      </div>
+    </section>
+
+    <!-- Product catalog section -->
+    <section class="section catalog-section" id="karya">
+      <div class="section-heading">
+        <div>
+          <h2>Jelajahi karya<span class="heading-dot">.</span>
+          </h2>
+        </div>
+        <a class="text-link" href="#karya">Lihat semua karya <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="catalog-tools">
+        <div class="category-filters" id="category-filters" aria-label="Filter kategori"></div>
+        <label class="search-field"><span aria-hidden="true">⌕</span><input id="product-search" type="search" placeholder="Cari karya atau pengrajin" aria-label="Cari karya atau pengrajin"></label>
+      </div>
+      <div class="product-grid" id="product-grid" aria-live="polite"></div>
+    </section>
+
+    <!-- Artisan story section -->
+    <section class="maker-section" id="pengrajin">
+      <div class="maker-photo">
+        <img src="https://images.unsplash.com/photo-1523726491678-bf852e717f6a?auto=format&fit=crop&w=1200&q=85" alt="Pengrajin bekerja dengan teliti di ruang kreatif">
+        <span class="photo-label">Ruang berkarya · Sidoarjo</span>
+      </div>
+      <div class="maker-copy">
+        <p class="eyebrow">Di balik setiap karya</p>
+        <h2>Tangan yang tekun.<br><em>Cerita yang hidup.</em></h2>
+        <p>Kami percaya kerajinan lokal pantas mendapat ruang yang lebih luas. Kriya Sidoarjo mempertemukan para pengrajin dengan orang-orang yang menghargai proses, kualitas, dan cerita di balik sebuah karya.</p>
+        <a class="text-link" href="#tentang">Cerita tentang Kriya <span aria-hidden="true">→</span></a>
+        <div class="maker-signature">Tumbuh bersama pengrajin lokal <span>✳</span></div>
+      </div>
+    </section>
+
+    <!-- Seller application call to action -->
+    <section class="join-section" id="tentang">
+      <div class="join-ornament" aria-hidden="true">꧁</div>
+      <p class="eyebrow">Punya karya untuk dibagikan?</p>
+      <h2>Mari tumbuh<br><em>bersama.</em></h2>
+      <p>Bawa karyamu lebih dekat kepada orang-orang yang akan menyukainya.</p>
+      <button class="button button-cream" type="button" data-action="apply">Daftar menjadi pengrajin <span aria-hidden="true">↗</span></button>
+      <div class="join-ornament join-ornament-bottom" aria-hidden="true">꧂</div>
+    </section>
+  </main>
+
+  <!-- Homepage footer -->
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="./index.html#home"><span class="brand-jawa" lang="jv">ꦏꦿꦶꦪ ꦱꦶꦢꦺꦴꦲꦂꦗꦺꦴ</span><span class="brand-name">kriya<span>sidoarjo</span></span></a>
+    <p>Karya lokal, cerita yang bernilai.</p>
+    <span>© 2026 Kriya Sidoarjo · Dibuat dengan hati di Jawa Timur</span>
+  </footer>
+
+  <!-- Reusable dialogs and notifications -->
+  <div class="modal-backdrop" id="modal-backdrop" hidden>
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" type="button" data-action="close" aria-label="Tutup">×</button>
+      <div id="modal-content"></div>
+    </section>
+  </div>
+  <div class="toast-region" id="toast-region" aria-live="polite"></div>
+</body>
+</html>

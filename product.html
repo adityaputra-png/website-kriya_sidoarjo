@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f5ee">
+  <meta name="description" content="Detail karya kerajinan lokal di Kriya Sidoarjo.">
+  <title>Detail karya · Kriya Sidoarjo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/responsive.css">
+  <script src="./js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#product-page">Lewati ke konten utama</a>
+  <div class="announcement">Dibuat dengan tangan, tumbuh dari Sidoarjo <span>✳</span> Dukung kriya lokal hari ini</div>
+  <header class="site-header">
+    <a class="brand" href="./index.html#home" aria-label="Kriya Sidoarjo, beranda">
+      <span class="brand-jawa" lang="jv">ꦏꦿꦶꦪ ꦱꦶꦢꦺꦴꦲꦂꦗꦺꦴ</span>
+      <span class="brand-name">kriya<span>sidoarjo</span></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Buka navigasi">☰</button>
+    <nav class="main-nav" aria-label="Navigasi utama">
+      <a href="./index.html#karya">Jelajahi karya</a>
+      <a href="./index.html#pengrajin">Pengrajin</a>
+      <a href="./index.html#tentang">Tentang kami</a>
+      <a href="./dashboard.html" data-action="dashboard">Dashboard</a>
+    </nav>
+    <div class="header-actions">
+      <label class="header-search">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg>
+        <input id="header-search" type="search" placeholder="Cari karya atau pengrajin" aria-label="Cari karya atau pengrajin">
+      </label>
+      <button class="cart-button" type="button" data-action="cart" aria-label="Keranjang belanja">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.2a2 2 0 0 0 1.9-1.4L21 8H6"></path><circle cx="9.5" cy="20" r="1"></circle><circle cx="18" cy="20" r="1"></circle></svg>
+        <span class="cart-count" id="cart-count" hidden>0</span>
+      </button>
+      <button class="button button-dark button-small" type="button" data-action="login" id="account-button">Masuk</button>
+    </div>
+  </header>
+  <main class="product-page" id="product-page" aria-live="polite"></main>
+  <div class="modal-backdrop" id="modal-backdrop" hidden>
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" type="button" data-action="close" aria-label="Tutup">×</button>
+      <div id="modal-content"></div>
+    </section>
+  </div>
+  <div class="toast-region" id="toast-region" aria-live="polite"></div>
+</body>
+</html>
