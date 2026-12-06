@@ -82,7 +82,7 @@ const state = {
 let databaseConnected = false;
 let activeDashboardTab = "ringkasan";
 
-const categories = ["Semua", "Batik", "Kulit", "Anyaman", "Kayu", "Keramik", "Tenun"];
+const categories = ["Semua", "Batik", "Kulit", "Anyaman", "Kayu", "Tanah Liat", "Tenun"];
 state.category = new URLSearchParams(window.location.search).get("category") || state.category;
 const selectedCartIds = new Set();
 const modal = document.getElementById("modal-backdrop");
